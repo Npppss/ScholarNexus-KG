@@ -13,8 +13,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 # Copy dan install requirements terlebih dahulu (layer caching)
 COPY requirements.txt .
-RUN pip install --upgrade pip \
- && pip install --prefix=/install --no-cache-dir -r requirements.txt
+RUN pip install --prefix=/install --no-cache-dir --default-timeout=100 --retries 5 -r requirements.txt
 
 
 # ── Stage 2: production — image final yang ringan ─────────────────────────
