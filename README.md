@@ -5,7 +5,7 @@
 [![Neo4j](https://img.shields.io/badge/database-Neo4j-018bff.svg)](https://neo4j.com/)
 [![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat&logo=redis&logoColor=white)](https://redis.io/)
 [![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)](https://reactjs.org/)
-[![LLM](https://img.shields.io/badge/LLM-G   emini_2.5_Flash-orange.svg)](https://aistudio.google.com/)
+[![LLM](https://img.shields.io/badge/LLM-Gemini_2.5_Flash-orange.svg)](https://aistudio.google.com/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **ScholarNexus-KG** adalah platform penelusuran silsilah riset dan tinjauan pustaka ilmiah berbasis AI yang mengintegrasikan **Knowledge Graph (Neo4j)**, **Vector Embeddings**, dan **Large Language Models (LLM)**. Platform ini dirancang untuk memetakan evolusi ide, menganalisis kontribusi ilmiah, serta menghubungkan keterkaitan metodologi antar-naskah penelitian secara otomatis.
